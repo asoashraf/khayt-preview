@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Khayt · Preview</title>
+<script>
+  // Static hosting has no server routes: send any unknown path back to the app's "not found" screen.
+  var base = location.pathname.split('/').slice(0, 2).join('/') + '/';
+  if (location.hostname.indexOf('github.io') === -1) base = '/';
+  location.replace(base + '#/en/not-found');
+</script>
+</head>
+<body><p>Page not found. <a href="./">Go to the home page</a>.</p></body>
+</html>
